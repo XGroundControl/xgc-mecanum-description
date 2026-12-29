@@ -1,0 +1,51 @@
+apt:
+  depends:
+  - ros-jazzy-urdf
+  distribution: noble
+  install:
+  - ros-jazzy-xgc-mecanum-description
+  package_architectures:
+    ros-jazzy-xgc-mecanum-description:
+    - amd64
+    - arm64
+  packages:
+  - ros-jazzy-xgc-mecanum-description
+groups:
+- gazebo-sim
+- ugv-tracking
+id: xgc-ros-jazzy-mecanum-description
+kind: ros2-apt
+name: Mecanum Description (Jazzy)
+ownership:
+  paths:
+  - /opt/ros/jazzy/share/mecanum_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/packages/mecanum_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/package_run_dependencies/mecanum_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/parent_prefix_path/mecanum_description
+release:
+  apt_versions:
+    noble: 0.1.0-4
+  ci_workflow: ci.yml
+  ref: jazzy
+  repository: XGroundControl/xgc-mecanum-description
+  workflow: release.yml
+ros:
+  distro: jazzy
+  packages:
+  - mecanum_description
+schema: xgc2.product.v1
+summary: Mecanum visual description for ROS Jazzy.
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-jazzy-xgc-mecanum-description
+
+    '
+  smoke_test: 'source /opt/ros/jazzy/setup.bash
+
+    ros2 pkg prefix mecanum_description
+
+    test -f /opt/ros/jazzy/share/mecanum_description/urdf/mecanum_visual.urdf
+
+    '
+version: 0.1.0-4

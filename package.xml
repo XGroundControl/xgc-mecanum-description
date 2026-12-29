@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>mecanum_description</name>
+  <version>0.1.0</version>
+  <description>Mecanum visual description for ROS Jazzy.</description>
+
+  <maintainer email="apt@xgroundcontrol.com">XGroundControl Maintainers</maintainer>
+  <url type="repository">https://github.com/XGroundControl/xgc-mecanum-description</url>
+  <license>BSD-3-Clause</license>
+  <license>CC-BY-NC-4.0</license>
+  <license>LicenseRef-XGC-NonCommercial-1.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>urdf</exec_depend>
+
+  <test_depend>ament_cmake_pytest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
