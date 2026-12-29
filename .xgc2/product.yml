@@ -1,0 +1,46 @@
+schema: xgc2.product.v1
+id: xgc-ros-noetic-mecanum-description
+name: Mecanum Description (Noetic)
+version: 0.1.0-13
+kind: ros1-apt
+summary: Mecanum visual description for ROS Noetic.
+groups:
+- gazebo-sim
+- ugv-tracking
+ros:
+  distro: noetic
+  packages:
+  - mecanum_description
+apt:
+  depends:
+  - ros-noetic-urdf
+  distribution: focal
+  install:
+  - ros-noetic-xgc-mecanum-description
+  package_architectures:
+    ros-noetic-xgc-mecanum-description:
+    - amd64
+    - arm64
+  packages:
+  - ros-noetic-xgc-mecanum-description
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-noetic-xgc-mecanum-description
+
+    '
+  smoke_test: 'rospack find mecanum_description
+
+    test -f /opt/ros/noetic/share/mecanum_description/urdf/mecanum_visual.urdf
+
+    '
+ownership:
+  paths:
+  - /opt/ros/noetic/share/mecanum_description
+release:
+  apt_versions:
+    focal: 0.1.0-13
+  ci_workflow: ci.yml
+  ref: noetic
+  repository: XGroundControl/xgc-mecanum-description
+  workflow: release.yml
