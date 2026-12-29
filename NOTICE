@@ -1,0 +1,16 @@
+Mecanum Description
+
+Mecanum geometry and source meshes come from ugv_sim in swarm-sync-sim.
+Copyright (c) 2024, Peixuan Shu. See LICENSE for the BSD 3-Clause terms.
+
+Visual URDF files and any reduced meshes adapt these materials for ROS.
+MODEL_ASSET_NOTICE.md identifies the upstream models. Existing licenses
+and any earlier permissions remain in effect. No trademark rights are granted.
+
+Copyright 2026 XGC-Team contributors.
+Only the original XGC model contributions and documentation are licensed
+under CC BY-NC 4.0. See LICENSES/CC-BY-NC-4.0.txt.
+
+New XGC distribution scripts, workflows and the release inventory test
+are licensed under LicenseRef-XGC-NonCommercial-1.0.
+See LICENSES/LicenseRef-XGC-NonCommercial-1.0.txt.
